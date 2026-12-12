@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://djc1353281sc4"]
+
+[ext_resource type="PackedScene" uid="uid://ctmgdvdg3l2bu" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Road_01.glb" id="1_4lhdk"]
+[ext_resource type="PackedScene" uid="uid://b2o2erpmcbu5p" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Road_02.glb" id="2_2vkav"]
+[ext_resource type="PackedScene" uid="uid://dr7ec1sjtyikt" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Road_04.glb" id="3_d4r3x"]
+[ext_resource type="PackedScene" uid="uid://cx5kalfpwnj34" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Road_05.glb" id="4_lpctg"]
+[ext_resource type="PackedScene" uid="uid://b1hpu7x56fqb1" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Road_06.glb" id="5_28ppp"]
+[ext_resource type="PackedScene" uid="uid://bm2mkp35q5w1f" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_01.glb" id="6_7rtth"]
+[ext_resource type="PackedScene" uid="uid://dumxnjrde22s" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_02.glb" id="7_jvdbg"]
+[ext_resource type="PackedScene" uid="uid://dq43g6qlrdhdt" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_03.glb" id="8_csysb"]
+[ext_resource type="PackedScene" uid="uid://cqftvj33h1syg" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_04.glb" id="9_8niny"]
+[ext_resource type="PackedScene" uid="uid://dvfjvfysoy72j" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_05.glb" id="10_di6o6"]
+[ext_resource type="PackedScene" uid="uid://7kuy0ghdohkd" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_06.glb" id="11_nfpr2"]
+[ext_resource type="PackedScene" uid="uid://b5w6jrh303pjx" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_07.glb" id="12_x7j6v"]
+[ext_resource type="PackedScene" uid="uid://by46sjbtsk2ge" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_08.glb" id="13_rgsbe"]
+[ext_resource type="PackedScene" uid="uid://kdgqg65t54mf" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_09.glb" id="14_tgdal"]
+[ext_resource type="PackedScene" uid="uid://drhwqyvvsarbr" path="res://addons/3D_Retro_World 0.01/GLTF/Roads/Tower_01.glb" id="15_gbssj"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_m4oiy"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_0lvn2"]
+sky_material = SubResource("ProceduralSkyMaterial_m4oiy")
+
+[sub_resource type="Environment" id="Environment_k05a4"]
+background_mode = 2
+sky = SubResource("Sky_0lvn2")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gnlbg"]
+albedo_color = Color(0.5372549, 0.5372549, 0.5372549, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_14jq3"]
+material = SubResource("StandardMaterial3D_gnlbg")
+
+[node name="Gym" type="Node3D" unique_id=699541736]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=315713642]
+environment = SubResource("Environment_k05a4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2121994318]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Road_01" parent="." unique_id=450989790 instance=ExtResource("1_4lhdk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.590553, 0, -12.505335)
+
+[node name="Road_02" parent="." unique_id=710410268 instance=ExtResource("2_2vkav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2807016, 0, -12.633266)
+
+[node name="Base" type="MeshInstance3D" parent="." unique_id=1599188701]
+transform = Transform3D(20, 0, 0, 0, 1, 0, 0, 0, 20, 0, 0, 0)
+mesh = SubResource("PlaneMesh_14jq3")
+
+[node name="Road_04" parent="." unique_id=2083186489 instance=ExtResource("3_d4r3x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 0, -12.3)
+
+[node name="Road_05" parent="." unique_id=2144169590 instance=ExtResource("4_lpctg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -0.7)
+
+[node name="Road_06" parent="." unique_id=2047354938 instance=ExtResource("5_28ppp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 0, -0.5)
+
+[node name="Sign_01" parent="." unique_id=925014555 instance=ExtResource("6_7rtth")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.6, 0, 13.7)
+
+[node name="Sign_02" parent="." unique_id=934271180 instance=ExtResource("7_jvdbg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 13.7)
+
+[node name="Sign_03" parent="." unique_id=1763562871 instance=ExtResource("8_csysb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.4, 0, 13.7)
+
+[node name="Sign_04" parent="." unique_id=336564205 instance=ExtResource("9_8niny")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.7, 0, 13.7)
+
+[node name="Sign_05" parent="." unique_id=1353361448 instance=ExtResource("10_di6o6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 13.6)
+
+[node name="Sign_06" parent="." unique_id=755778104 instance=ExtResource("11_nfpr2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.4, 0, 14.8)
+
+[node name="Sign_07" parent="." unique_id=942602907 instance=ExtResource("12_x7j6v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.9, 0, 14.7)
+
+[node name="Sign_08" parent="." unique_id=749733212 instance=ExtResource("13_rgsbe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.800001, 0, 14.7)
+
+[node name="Sign_09" parent="." unique_id=1403587324 instance=ExtResource("14_tgdal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.3, 0, 14.6)
+
+[node name="Tower_01" parent="." unique_id=1737673925 instance=ExtResource("15_gbssj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.900001, 0, 15.400001)
