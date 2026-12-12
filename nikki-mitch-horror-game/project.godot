@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="NikkiMitchHorrorGame"
-run/main_scene="uid://ccn6ho52sjv61"
+run/main_scene="uid://d2k42oh315po7"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -78,6 +78,11 @@ look_down={
 "events": [Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":3,"axis_value":1.0,"script":null)
 ]
 }
+
+[layer_names]
+
+3d_physics/layer_1="World"
+3d_physics/layer_2="Players_and_Triggers"
 
 [physics]
 

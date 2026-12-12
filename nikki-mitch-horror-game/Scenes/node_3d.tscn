@@ -1,7 +1,14 @@
-[gd_scene format=3 uid="uid://ccn6ho52sjv61"]
+[gd_scene format=3 uid="uid://d2k42oh315po7"]
 
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://Addons/proto_controller/proto_controller.tscn" id="1_7q7q3"]
 [ext_resource type="PackedScene" uid="uid://bwah2d6ce8o5q" path="res://Scenes/dashed_line_road.tscn" id="2_bi5fs"]
+[ext_resource type="PackedScene" uid="uid://rd33ujkrs2su" path="res://Scenes/guardrail.tscn" id="3_okq71"]
+[ext_resource type="AudioStream" uid="uid://b3wmsawxpxtm7" path="res://Addons/Audio/Metal_Hit.wav" id="4_wosnj"]
+
+[sub_resource type="GDScript" id="GDScript_okq71"]
+script/source = "extends Node3D
+	
+"
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4xowi"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -16,7 +23,11 @@ sky = SubResource("Sky_a202f")
 tonemap_mode = 2
 glow_enabled = true
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_gnlbg"]
+size = Vector3(2.1416016, 0.49066162, 0.5)
+
 [node name="Main" type="Node3D" unique_id=816037966]
+script = SubResource("GDScript_okq71")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1282449134]
 environment = SubResource("Environment_noarx")
@@ -26,16 +37,212 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="ProtoController" parent="." unique_id=807370710 instance=ExtResource("1_7q7q3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.727751)
+collision_layer = 1
 input_left = "move_left"
 input_right = "move_right"
 input_forward = "move_up"
 input_back = "move_down"
 
-[node name="DashedLineRoad" parent="." unique_id=1592315582 instance=ExtResource("2_bi5fs")]
+[node name="Roads" type="Node" parent="." unique_id=439692972]
+
+[node name="DashedLineRoad" parent="Roads" unique_id=1592315582 instance=ExtResource("2_bi5fs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -0.1)
+collision_mask = 1
 
-[node name="DashedLineRoad2" parent="." unique_id=1955086172 instance=ExtResource("2_bi5fs")]
+[node name="DashedLineRoad2" parent="Roads" unique_id=1955086172 instance=ExtResource("2_bi5fs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -10.1)
+collision_mask = 1
 
-[node name="DashedLineRoad3" parent="." unique_id=1194404691 instance=ExtResource("2_bi5fs")]
+[node name="DashedLineRoad3" parent="Roads" unique_id=1194404691 instance=ExtResource("2_bi5fs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 9.900001)
+collision_mask = 1
+
+[node name="Guardrails" type="Node" parent="." unique_id=128053808]
+
+[node name="Area3D" type="Area3D" parent="Guardrails" unique_id=784604890]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072683, 0, 13.9)
+
+[node name="Guardrail" parent="Guardrails/Area3D" unique_id=542883341 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D" unique_id=38401896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D2" type="Area3D" parent="Guardrails" unique_id=1013977745]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072683, 0, 11.9)
+
+[node name="Guardrail" parent="Guardrails/Area3D2" unique_id=27604154 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D2" unique_id=800988803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D3" type="Area3D" parent="Guardrails" unique_id=91429939]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072683, 0, 9.9)
+
+[node name="Guardrail" parent="Guardrails/Area3D3" unique_id=454602928 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D3" unique_id=1792012454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D4" type="Area3D" parent="Guardrails" unique_id=1119589650]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072683, 0, 7.8999996)
+
+[node name="Guardrail" parent="Guardrails/Area3D4" unique_id=5022083 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D4" unique_id=725265401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D5" type="Area3D" parent="Guardrails" unique_id=1214526804]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.107269, 0, 5.8999996)
+
+[node name="Guardrail" parent="Guardrails/Area3D5" unique_id=760366528 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D5" unique_id=1113869988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D6" type="Area3D" parent="Guardrails" unique_id=2033048642]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.107269, 0, 3.8999996)
+
+[node name="Guardrail" parent="Guardrails/Area3D6" unique_id=911445761 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D6" unique_id=188515602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D7" type="Area3D" parent="Guardrails" unique_id=1873382516]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.107269, 0, 1.8999996)
+
+[node name="Guardrail" parent="Guardrails/Area3D7" unique_id=1789916004 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D7" unique_id=1988796809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D8" type="Area3D" parent="Guardrails" unique_id=654420810]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.107269, 0, -0.10000038)
+
+[node name="Guardrail" parent="Guardrails/Area3D8" unique_id=1107348532 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D8" unique_id=63389292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D9" type="Area3D" parent="Guardrails" unique_id=266340774]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072693, 0, -2.1000004)
+
+[node name="Guardrail" parent="Guardrails/Area3D9" unique_id=1771180685 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D9" unique_id=1664470498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D10" type="Area3D" parent="Guardrails" unique_id=559535826]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072693, 0, -4.1000004)
+
+[node name="Guardrail" parent="Guardrails/Area3D10" unique_id=12382289 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D10" unique_id=1149095121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D11" type="Area3D" parent="Guardrails" unique_id=1889902520]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072693, 0, -6.1000004)
+
+[node name="Guardrail" parent="Guardrails/Area3D11" unique_id=909305183 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D11" unique_id=315928767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D12" type="Area3D" parent="Guardrails" unique_id=1376803775]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072693, 0, -8.1)
+
+[node name="Guardrail" parent="Guardrails/Area3D12" unique_id=8481725 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D12" unique_id=143540811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D13" type="Area3D" parent="Guardrails" unique_id=557346170]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072693, 0, -10.1)
+
+[node name="Guardrail" parent="Guardrails/Area3D13" unique_id=267001092 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D13" unique_id=920465635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D14" type="Area3D" parent="Guardrails" unique_id=1108896202]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072693, 0, -12.1)
+
+[node name="Guardrail" parent="Guardrails/Area3D14" unique_id=437506707 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D14" unique_id=1637843769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Area3D15" type="Area3D" parent="Guardrails" unique_id=920950523]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.1072693, 0, -14.1)
+
+[node name="Guardrail" parent="Guardrails/Area3D15" unique_id=1258545479 instance=ExtResource("3_okq71")]
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Guardrails/Area3D15" unique_id=962336034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05029297, 0.5445862, 0.15000033)
+shape = SubResource("BoxShape3D_gnlbg")
+
+[node name="Node" type="Node" parent="." unique_id=1352706678]
+
+[node name="MetalHitAudio3D" type="AudioStreamPlayer3D" parent="Node" unique_id=476254552]
+unique_name_in_owner = true
+stream = ExtResource("4_wosnj")
+
+[connection signal="body_entered" from="Guardrails/Area3D" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D2" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D3" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D4" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D5" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D6" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D7" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D8" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D9" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D10" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D11" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D12" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D13" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D14" to="ProtoController" method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="Guardrails/Area3D15" to="ProtoController" method="_on_area_3d_body_entered"]
