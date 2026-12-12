@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1ra341fh13oj"
-path.s3tc="res://.godot/imported/Douglas_Fir_F_AtlasAlbedo.png-98fa46c77d6e326705d9f433a9c6e7f9.s3tc.ctex"
+path.s3tc="res://.godot/imported/Douglas_Fir_F_AtlasAlbedo.png-32f421246d906aa24f008a67049304d2.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_F_AtlasAlbedo.png"
-dest_files=["res://.godot/imported/Douglas_Fir_F_AtlasAlbedo.png-98fa46c77d6e326705d9f433a9c6e7f9.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_F_AtlasAlbedo.png"
+dest_files=["res://.godot/imported/Douglas_Fir_F_AtlasAlbedo.png-32f421246d906aa24f008a67049304d2.s3tc.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dnrvgrtrcnp7n"
-path="res://.godot/imported/FireExtinguisher.glb-bc70fb153625859e006e31eb7cafb771.scn"
+path="res://.godot/imported/FireExtinguisher.glb-752afa7ffccb71cb5e587f2492811dd7.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/FireExtinguisher.glb"
-dest_files=["res://.godot/imported/FireExtinguisher.glb-bc70fb153625859e006e31eb7cafb771.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/FireExtinguisher.glb"
+dest_files=["res://.godot/imported/FireExtinguisher.glb-752afa7ffccb71cb5e587f2492811dd7.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwe42elv17kcw"
-path.s3tc="res://.godot/imported/Wall_4x3_B_Walls.png-842911a434e9b0028f3fcf941a1c367f.s3tc.ctex"
+path.s3tc="res://.godot/imported/Wall_4x3_B_Walls.png-93b7dbbff6a1a90065c170c46bb99fe8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Wall_4x3_B_Walls.png"
-dest_files=["res://.godot/imported/Wall_4x3_B_Walls.png-842911a434e9b0028f3fcf941a1c367f.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Wall_4x3_B_Walls.png"
+dest_files=["res://.godot/imported/Wall_4x3_B_Walls.png-93b7dbbff6a1a90065c170c46bb99fe8.s3tc.ctex"]
 
 [params]
 

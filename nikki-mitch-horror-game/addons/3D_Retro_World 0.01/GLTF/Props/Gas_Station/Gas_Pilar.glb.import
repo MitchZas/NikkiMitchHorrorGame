@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://6w4uqnq4dwg0"
-path="res://.godot/imported/Gas_Pilar.glb-1bbe4fedc42e04dff2731bce846a5cf1.scn"
+path="res://.godot/imported/Gas_Pilar.glb-da2c0ca03879d111b49bb10c0ee2cb6e.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas_Pilar.glb"
-dest_files=["res://.godot/imported/Gas_Pilar.glb-1bbe4fedc42e04dff2731bce846a5cf1.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas_Pilar.glb"
+dest_files=["res://.godot/imported/Gas_Pilar.glb-da2c0ca03879d111b49bb10c0ee2cb6e.scn"]
 
 [params]
 

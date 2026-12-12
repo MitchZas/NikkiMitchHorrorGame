@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dahnba3cqem7h"
-path.s3tc="res://.godot/imported/Roof_Base_Corner_Walls.png-34e05e162cd895986e7d518cc6d8ac60.s3tc.ctex"
+path.s3tc="res://.godot/imported/Roof_Base_Corner_Walls.png-c9c450c6c259f48304248ba5bd31f906.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Roof_Base_Corner_Walls.png"
-dest_files=["res://.godot/imported/Roof_Base_Corner_Walls.png-34e05e162cd895986e7d518cc6d8ac60.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Roof_Base_Corner_Walls.png"
+dest_files=["res://.godot/imported/Roof_Base_Corner_Walls.png-c9c450c6c259f48304248ba5bd31f906.s3tc.ctex"]
 
 [params]
 

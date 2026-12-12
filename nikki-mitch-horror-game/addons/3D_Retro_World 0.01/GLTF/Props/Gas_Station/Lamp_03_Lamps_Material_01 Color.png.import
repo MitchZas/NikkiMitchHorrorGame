@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://33uotfc67cfn"
-path.s3tc="res://.godot/imported/Lamp_03_Lamps_Material_01 Color.png-f6b07f56f8690cb84198a59a49049cfa.s3tc.ctex"
+path.s3tc="res://.godot/imported/Lamp_03_Lamps_Material_01 Color.png-4a204df62a16b6f2a2f763a236d22005.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Lamp_03_Lamps_Material_01 Color.png"
-dest_files=["res://.godot/imported/Lamp_03_Lamps_Material_01 Color.png-f6b07f56f8690cb84198a59a49049cfa.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Lamp_03_Lamps_Material_01 Color.png"
+dest_files=["res://.godot/imported/Lamp_03_Lamps_Material_01 Color.png-4a204df62a16b6f2a2f763a236d22005.s3tc.ctex"]
 
 [params]
 

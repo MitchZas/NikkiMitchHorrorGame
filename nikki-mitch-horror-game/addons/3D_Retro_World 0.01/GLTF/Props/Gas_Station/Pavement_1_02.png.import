@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ddo38yrdno6j1"
-path.s3tc="res://.godot/imported/Pavement_1_02.png-564c669cc9c61a1b5829497a8b71cb5f.s3tc.ctex"
+path.s3tc="res://.godot/imported/Pavement_1_02.png-c62185ce49a1044f8c3e18f1ea98fd29.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Pavement_1_02.png"
-dest_files=["res://.godot/imported/Pavement_1_02.png-564c669cc9c61a1b5829497a8b71cb5f.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Pavement_1_02.png"
+dest_files=["res://.godot/imported/Pavement_1_02.png-c62185ce49a1044f8c3e18f1ea98fd29.s3tc.ctex"]
 
 [params]
 

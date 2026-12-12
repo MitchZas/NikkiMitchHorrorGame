@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://drhwqyvvsarbr"
-path="res://.godot/imported/Tower_01.glb-c7503372a7ba4a00c08d60eb8fe70fc7.scn"
+path="res://.godot/imported/Tower_01.glb-522a2a62110f4b2c92d4e220ec16a234.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Roads/Tower_01.glb"
-dest_files=["res://.godot/imported/Tower_01.glb-c7503372a7ba4a00c08d60eb8fe70fc7.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Roads/Tower_01.glb"
+dest_files=["res://.godot/imported/Tower_01.glb-522a2a62110f4b2c92d4e220ec16a234.scn"]
 
 [params]
 

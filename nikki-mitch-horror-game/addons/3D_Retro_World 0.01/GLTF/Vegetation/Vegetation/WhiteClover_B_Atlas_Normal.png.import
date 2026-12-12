@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3nk3ljtdolmm"
-path.s3tc="res://.godot/imported/WhiteClover_B_Atlas_Normal.png-7d87916f340a0b7d74a1e35d396035e1.s3tc.ctex"
+path.s3tc="res://.godot/imported/WhiteClover_B_Atlas_Normal.png-c71107964459b2d9460c33238893634b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/WhiteClover_B_Atlas_Normal.png"
-dest_files=["res://.godot/imported/WhiteClover_B_Atlas_Normal.png-7d87916f340a0b7d74a1e35d396035e1.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/WhiteClover_B_Atlas_Normal.png"
+dest_files=["res://.godot/imported/WhiteClover_B_Atlas_Normal.png-c71107964459b2d9460c33238893634b.s3tc.ctex"]
 
 [params]
 

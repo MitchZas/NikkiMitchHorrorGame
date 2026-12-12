@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qqdg6kf1v4wr"
-path.s3tc="res://.godot/imported/Mate_B_YerbaMate_2_Billboard_Color.png-ce528d09b9719b46ab226bba0a4734d1.s3tc.ctex"
+path.s3tc="res://.godot/imported/Mate_B_YerbaMate_2_Billboard_Color.png-22577c8cae8737afa23f397ce65462d4.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Mate_B_YerbaMate_2_Billboard_Color.png"
-dest_files=["res://.godot/imported/Mate_B_YerbaMate_2_Billboard_Color.png-ce528d09b9719b46ab226bba0a4734d1.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Mate_B_YerbaMate_2_Billboard_Color.png"
+dest_files=["res://.godot/imported/Mate_B_YerbaMate_2_Billboard_Color.png-22577c8cae8737afa23f397ce65462d4.s3tc.ctex"]
 
 [params]
 

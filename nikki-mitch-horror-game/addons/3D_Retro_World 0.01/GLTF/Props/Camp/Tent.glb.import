@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c68y1dp81b8be"
-path="res://.godot/imported/Tent.glb-73ff9cc44f8c422c5c2955056661314f.scn"
+path="res://.godot/imported/Tent.glb-7fceaaa4dfd6b86f4eac2d327dd57a3c.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Tent.glb"
-dest_files=["res://.godot/imported/Tent.glb-73ff9cc44f8c422c5c2955056661314f.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Tent.glb"
+dest_files=["res://.godot/imported/Tent.glb-7fceaaa4dfd6b86f4eac2d327dd57a3c.scn"]
 
 [params]
 

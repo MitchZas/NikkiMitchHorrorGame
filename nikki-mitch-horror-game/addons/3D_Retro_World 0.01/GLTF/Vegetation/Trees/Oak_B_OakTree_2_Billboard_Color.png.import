@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://17kioaur1vtq"
-path.s3tc="res://.godot/imported/Oak_B_OakTree_2_Billboard_Color.png-b60b54486defe002402f2d32b5cb131c.s3tc.ctex"
+path.s3tc="res://.godot/imported/Oak_B_OakTree_2_Billboard_Color.png-c1de42cf16186aa42009a1fdd25add70.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_B_OakTree_2_Billboard_Color.png"
-dest_files=["res://.godot/imported/Oak_B_OakTree_2_Billboard_Color.png-b60b54486defe002402f2d32b5cb131c.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_B_OakTree_2_Billboard_Color.png"
+dest_files=["res://.godot/imported/Oak_B_OakTree_2_Billboard_Color.png-c1de42cf16186aa42009a1fdd25add70.s3tc.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://da7prh8gf0qx0"
-path.s3tc="res://.godot/imported/Tent_Tent Color.png-f146d3223b665b011a8a740a544b025b.s3tc.ctex"
+path.s3tc="res://.godot/imported/Tent_Tent Color.png-85b177067e6eed9cfe38c5f9adb72866.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Tent_Tent Color.png"
-dest_files=["res://.godot/imported/Tent_Tent Color.png-f146d3223b665b011a8a740a544b025b.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Tent_Tent Color.png"
+dest_files=["res://.godot/imported/Tent_Tent Color.png-85b177067e6eed9cfe38c5f9adb72866.s3tc.ctex"]
 
 [params]
 

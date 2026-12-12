@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cugprgq3udfdo"
-path.s3tc="res://.godot/imported/Road_04_Base_02.png-005213642868629cc0cf1cbeb2fbb12b.s3tc.ctex"
+path.s3tc="res://.godot/imported/Road_04_Base_02.png-6a6360a2664fa508f717f6111b4f0163.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Roads/Road_04_Base_02.png"
-dest_files=["res://.godot/imported/Road_04_Base_02.png-005213642868629cc0cf1cbeb2fbb12b.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Roads/Road_04_Base_02.png"
+dest_files=["res://.godot/imported/Road_04_Base_02.png-6a6360a2664fa508f717f6111b4f0163.s3tc.ctex"]
 
 [params]
 

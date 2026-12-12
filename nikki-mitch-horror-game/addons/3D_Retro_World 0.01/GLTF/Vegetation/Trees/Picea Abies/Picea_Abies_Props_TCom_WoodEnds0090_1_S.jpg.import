@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4dginm2ln13u"
-path.s3tc="res://.godot/imported/Picea_Abies_Props_TCom_WoodEnds0090_1_S.jpg-a4dda3a243e3c7b13d7bc1e59aebfd8b.s3tc.ctex"
+path.s3tc="res://.godot/imported/Picea_Abies_Props_TCom_WoodEnds0090_1_S.jpg-36ff04c5dec8c6c713066f6724a5debd.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_Props_TCom_WoodEnds0090_1_S.jpg"
-dest_files=["res://.godot/imported/Picea_Abies_Props_TCom_WoodEnds0090_1_S.jpg-a4dda3a243e3c7b13d7bc1e59aebfd8b.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_Props_TCom_WoodEnds0090_1_S.jpg"
+dest_files=["res://.godot/imported/Picea_Abies_Props_TCom_WoodEnds0090_1_S.jpg-36ff04c5dec8c6c713066f6724a5debd.s3tc.ctex"]
 
 [params]
 

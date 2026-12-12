@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cjtxp27kul4hk"
-path.s3tc="res://.godot/imported/Douglas_Fir_D_BarkAlbedo.png-1e03ef570e61f72d23ff2a5bb6954d68.s3tc.ctex"
+path.s3tc="res://.godot/imported/Douglas_Fir_D_BarkAlbedo.png-12bd11f670e37741ea6980d70d45a7b3.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_D_BarkAlbedo.png"
-dest_files=["res://.godot/imported/Douglas_Fir_D_BarkAlbedo.png-1e03ef570e61f72d23ff2a5bb6954d68.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_D_BarkAlbedo.png"
+dest_files=["res://.godot/imported/Douglas_Fir_D_BarkAlbedo.png-12bd11f670e37741ea6980d70d45a7b3.s3tc.ctex"]
 
 [params]
 

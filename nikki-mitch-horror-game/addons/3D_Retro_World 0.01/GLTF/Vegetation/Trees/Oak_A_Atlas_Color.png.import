@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bjv8jn3g435yp"
-path.s3tc="res://.godot/imported/Oak_A_Atlas_Color.png-de4402262eb68a9f900ad7787dd0a978.s3tc.ctex"
+path.s3tc="res://.godot/imported/Oak_A_Atlas_Color.png-83129f79e40fba492bbd93a93d9d7e9e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_A_Atlas_Color.png"
-dest_files=["res://.godot/imported/Oak_A_Atlas_Color.png-de4402262eb68a9f900ad7787dd0a978.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_A_Atlas_Color.png"
+dest_files=["res://.godot/imported/Oak_A_Atlas_Color.png-83129f79e40fba492bbd93a93d9d7e9e.s3tc.ctex"]
 
 [params]
 

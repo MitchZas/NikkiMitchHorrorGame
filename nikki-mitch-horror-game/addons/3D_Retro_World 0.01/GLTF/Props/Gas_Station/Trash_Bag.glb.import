@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dnyyrg1jr3fj7"
-path="res://.godot/imported/Trash_Bag.glb-079329bbf0b83e30f4475b3eb1ea27b1.scn"
+path="res://.godot/imported/Trash_Bag.glb-90e28810571cefe39392431905f1c3c7.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Trash_Bag.glb"
-dest_files=["res://.godot/imported/Trash_Bag.glb-079329bbf0b83e30f4475b3eb1ea27b1.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Trash_Bag.glb"
+dest_files=["res://.godot/imported/Trash_Bag.glb-90e28810571cefe39392431905f1c3c7.scn"]
 
 [params]
 

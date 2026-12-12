@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cbd1smf0c5cny"
-path.s3tc="res://.godot/imported/Rock_01_Rock_Material_01 Color.png-ca62f84560510498b6d23bd04f052e10.s3tc.ctex"
+path.s3tc="res://.godot/imported/Rock_01_Rock_Material_01 Color.png-fc91b1288a4359efaf04086253f1703f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Rocks/Rock_01_Rock_Material_01 Color.png"
-dest_files=["res://.godot/imported/Rock_01_Rock_Material_01 Color.png-ca62f84560510498b6d23bd04f052e10.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Rocks/Rock_01_Rock_Material_01 Color.png"
+dest_files=["res://.godot/imported/Rock_01_Rock_Material_01 Color.png-fc91b1288a4359efaf04086253f1703f.s3tc.ctex"]
 
 [params]
 

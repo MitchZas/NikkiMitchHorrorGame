@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cf37soj4wuba3"
-path.s3tc="res://.godot/imported/Light_Sign_Sign_Material_001 Color.png-9025349b662c989025edc399d4495eac.s3tc.ctex"
+path.s3tc="res://.godot/imported/Light_Sign_Sign_Material_001 Color.png-39fdf08c95e90982c44ef076f44eb3c0.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Light_Sign_Sign_Material_001 Color.png"
-dest_files=["res://.godot/imported/Light_Sign_Sign_Material_001 Color.png-9025349b662c989025edc399d4495eac.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Light_Sign_Sign_Material_001 Color.png"
+dest_files=["res://.godot/imported/Light_Sign_Sign_Material_001 Color.png-39fdf08c95e90982c44ef076f44eb3c0.s3tc.ctex"]
 
 [params]
 

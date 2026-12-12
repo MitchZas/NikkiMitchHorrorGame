@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bp2db7degkk37"
-path.s3tc="res://.godot/imported/Birch_C_BirchTree_3_Billboard_Color.png-c1e6dd4da8c8034442e01e509acb5676.s3tc.ctex"
+path.s3tc="res://.godot/imported/Birch_C_BirchTree_3_Billboard_Color.png-2105ce4f7a46bb9bcc94bf1ec1d52f85.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_C_BirchTree_3_Billboard_Color.png"
-dest_files=["res://.godot/imported/Birch_C_BirchTree_3_Billboard_Color.png-c1e6dd4da8c8034442e01e509acb5676.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_C_BirchTree_3_Billboard_Color.png"
+dest_files=["res://.godot/imported/Birch_C_BirchTree_3_Billboard_Color.png-2105ce4f7a46bb9bcc94bf1ec1d52f85.s3tc.ctex"]
 
 [params]
 

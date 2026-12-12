@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b15suh7bwqiop"
-path.s3tc="res://.godot/imported/Lantern_Camping_01 1 Color.png-7e11f445877292febca6efcc9dfcc357.s3tc.ctex"
+path.s3tc="res://.godot/imported/Lantern_Camping_01 1 Color.png-bbb45206c38530769481375f4558495b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Lantern_Camping_01 1 Color.png"
-dest_files=["res://.godot/imported/Lantern_Camping_01 1 Color.png-7e11f445877292febca6efcc9dfcc357.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Lantern_Camping_01 1 Color.png"
+dest_files=["res://.godot/imported/Lantern_Camping_01 1 Color.png-bbb45206c38530769481375f4558495b.s3tc.ctex"]
 
 [params]
 

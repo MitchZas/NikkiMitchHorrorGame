@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d3jcdxmk8cy28"
-path="res://.godot/imported/Guardrail.glb-34799e7717245535cedfdc92e198c8d6.scn"
+path="res://.godot/imported/Guardrail.glb-690a9ec8950c166ad2f9b81306b82390.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Roads/Guardrail.glb"
-dest_files=["res://.godot/imported/Guardrail.glb-34799e7717245535cedfdc92e198c8d6.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Roads/Guardrail.glb"
+dest_files=["res://.godot/imported/Guardrail.glb-690a9ec8950c166ad2f9b81306b82390.scn"]
 
 [params]
 

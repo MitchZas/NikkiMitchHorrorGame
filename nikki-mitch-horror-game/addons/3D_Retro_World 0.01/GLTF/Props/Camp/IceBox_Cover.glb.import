@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d2s3gvk84gv27"
-path="res://.godot/imported/IceBox_Cover.glb-f6ccf22ef13e5c6f49d4ddc2adc0bcf8.scn"
+path="res://.godot/imported/IceBox_Cover.glb-280de6ec8c803b680a24b2441ef96397.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/IceBox_Cover.glb"
-dest_files=["res://.godot/imported/IceBox_Cover.glb-f6ccf22ef13e5c6f49d4ddc2adc0bcf8.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/IceBox_Cover.glb"
+dest_files=["res://.godot/imported/IceBox_Cover.glb-280de6ec8c803b680a24b2441ef96397.scn"]
 
 [params]
 

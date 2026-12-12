@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cvdk2nnqqbsmi"
-path="res://.godot/imported/Oak_A.glb-cd509437db83f7060d80ac975e55c4ce.scn"
+path="res://.godot/imported/Oak_A.glb-6d870e10858c3cc2acd75ebc2e6e5f76.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_A.glb"
-dest_files=["res://.godot/imported/Oak_A.glb-cd509437db83f7060d80ac975e55c4ce.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_A.glb"
+dest_files=["res://.godot/imported/Oak_A.glb-6d870e10858c3cc2acd75ebc2e6e5f76.scn"]
 
 [params]
 

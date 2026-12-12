@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bve80p7bvs16p"
-path="res://.godot/imported/Bag.glb-d308572035b685dbba00376cc767d46c.scn"
+path="res://.godot/imported/Bag.glb-d9fbcb27ace01754df7d5d97605e4394.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Bag.glb"
-dest_files=["res://.godot/imported/Bag.glb-d308572035b685dbba00376cc767d46c.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Bag.glb"
+dest_files=["res://.godot/imported/Bag.glb-d9fbcb27ace01754df7d5d97605e4394.scn"]
 
 [params]
 

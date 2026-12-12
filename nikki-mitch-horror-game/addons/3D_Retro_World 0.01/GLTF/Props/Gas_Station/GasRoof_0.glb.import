@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://m33f1xhaalsq"
-path="res://.godot/imported/GasRoof_0.glb-4d05ed31ffe543a45b9fddc1770eadf0.scn"
+path="res://.godot/imported/GasRoof_0.glb-a23ed6df48e9d45664145f045fb9cba4.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/GasRoof_0.glb"
-dest_files=["res://.godot/imported/GasRoof_0.glb-4d05ed31ffe543a45b9fddc1770eadf0.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/GasRoof_0.glb"
+dest_files=["res://.godot/imported/GasRoof_0.glb-a23ed6df48e9d45664145f045fb9cba4.scn"]
 
 [params]
 

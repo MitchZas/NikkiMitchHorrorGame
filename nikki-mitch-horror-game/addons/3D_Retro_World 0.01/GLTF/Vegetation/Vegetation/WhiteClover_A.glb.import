@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cd4q5wyeoixhn"
-path="res://.godot/imported/WhiteClover_A.glb-f0a6ac8c7fdfeb1b47bc85d5fdea014b.scn"
+path="res://.godot/imported/WhiteClover_A.glb-d1cc4ab59f8459659270600171146bf9.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/WhiteClover_A.glb"
-dest_files=["res://.godot/imported/WhiteClover_A.glb-f0a6ac8c7fdfeb1b47bc85d5fdea014b.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/WhiteClover_A.glb"
+dest_files=["res://.godot/imported/WhiteClover_A.glb-d1cc4ab59f8459659270600171146bf9.scn"]
 
 [params]
 

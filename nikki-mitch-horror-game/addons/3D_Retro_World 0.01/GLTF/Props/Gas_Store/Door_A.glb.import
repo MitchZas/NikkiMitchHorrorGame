@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cfplsm72osa0y"
-path="res://.godot/imported/Door_A.glb-fb7fe6065035a19b3b6d7cabf427709e.scn"
+path="res://.godot/imported/Door_A.glb-d294809152cd08eddb060dd8e2c1b7d6.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Door_A.glb"
-dest_files=["res://.godot/imported/Door_A.glb-fb7fe6065035a19b3b6d7cabf427709e.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Door_A.glb"
+dest_files=["res://.godot/imported/Door_A.glb-d294809152cd08eddb060dd8e2c1b7d6.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhhn3rm1grcbn"
-path.s3tc="res://.godot/imported/Eucalyptus_C_Bark_Color.png-bde614505754edb611cd4eca2df67138.s3tc.ctex"
+path.s3tc="res://.godot/imported/Eucalyptus_C_Bark_Color.png-d6cd5555fb304df20673c5705c05cf86.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Eucalyptus_C_Bark_Color.png"
-dest_files=["res://.godot/imported/Eucalyptus_C_Bark_Color.png-bde614505754edb611cd4eca2df67138.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Eucalyptus_C_Bark_Color.png"
+dest_files=["res://.godot/imported/Eucalyptus_C_Bark_Color.png-d6cd5555fb304df20673c5705c05cf86.s3tc.ctex"]
 
 [params]
 

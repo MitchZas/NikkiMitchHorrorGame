@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dj05bhrb7id6j"
-path.s3tc="res://.godot/imported/Picea_Abies_B_AtlasAlbedo.png-e4eef0979f07fcf02eb2dd81dcc8437f.s3tc.ctex"
+path.s3tc="res://.godot/imported/Picea_Abies_B_AtlasAlbedo.png-deb497a3a4e550a65f8316780cb8e3da.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_B_AtlasAlbedo.png"
-dest_files=["res://.godot/imported/Picea_Abies_B_AtlasAlbedo.png-e4eef0979f07fcf02eb2dd81dcc8437f.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_B_AtlasAlbedo.png"
+dest_files=["res://.godot/imported/Picea_Abies_B_AtlasAlbedo.png-deb497a3a4e550a65f8316780cb8e3da.s3tc.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://kdgqg65t54mf"
-path="res://.godot/imported/Sign_09.glb-345af3548c36f4f753b287d56facfbf4.scn"
+path="res://.godot/imported/Sign_09.glb-cf7e27a7e6313f5fa067a8f47dcc931e.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_09.glb"
-dest_files=["res://.godot/imported/Sign_09.glb-345af3548c36f4f753b287d56facfbf4.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Roads/Sign_09.glb"
+dest_files=["res://.godot/imported/Sign_09.glb-cf7e27a7e6313f5fa067a8f47dcc931e.scn"]
 
 [params]
 

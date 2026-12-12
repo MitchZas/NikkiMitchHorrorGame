@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1p5a5c6jrjch"
-path.s3tc="res://.godot/imported/Flag_Red_Sign_Material_001 Color.png-91f94932706091ba24a65b61caee598e.s3tc.ctex"
+path.s3tc="res://.godot/imported/Flag_Red_Sign_Material_001 Color.png-41e52cd74a3e8ab45a8acd9c5366fde4.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Flag_Red_Sign_Material_001 Color.png"
-dest_files=["res://.godot/imported/Flag_Red_Sign_Material_001 Color.png-91f94932706091ba24a65b61caee598e.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Flag_Red_Sign_Material_001 Color.png"
+dest_files=["res://.godot/imported/Flag_Red_Sign_Material_001 Color.png-41e52cd74a3e8ab45a8acd9c5366fde4.s3tc.ctex"]
 
 [params]
 

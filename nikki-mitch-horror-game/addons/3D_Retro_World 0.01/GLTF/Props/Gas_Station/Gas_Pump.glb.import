@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://wqfsfyexag8j"
-path="res://.godot/imported/Gas_Pump.glb-d49822e1204d8049c621b929a1302a24.scn"
+path="res://.godot/imported/Gas_Pump.glb-a83d325db34cf91ab6f5a4fc42dab958.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas_Pump.glb"
-dest_files=["res://.godot/imported/Gas_Pump.glb-d49822e1204d8049c621b929a1302a24.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas_Pump.glb"
+dest_files=["res://.godot/imported/Gas_Pump.glb-a83d325db34cf91ab6f5a4fc42dab958.scn"]
 
 [params]
 

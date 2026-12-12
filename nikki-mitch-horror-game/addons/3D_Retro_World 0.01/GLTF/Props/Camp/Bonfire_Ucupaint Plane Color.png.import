@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://muaea7wndj7s"
-path.s3tc="res://.godot/imported/Bonfire_Ucupaint Plane Color.png-8646589a2877b9dcb89ac63469636ebd.s3tc.ctex"
+path.s3tc="res://.godot/imported/Bonfire_Ucupaint Plane Color.png-139b193f8444639b7542691a257a486c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Bonfire_Ucupaint Plane Color.png"
-dest_files=["res://.godot/imported/Bonfire_Ucupaint Plane Color.png-8646589a2877b9dcb89ac63469636ebd.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Bonfire_Ucupaint Plane Color.png"
+dest_files=["res://.godot/imported/Bonfire_Ucupaint Plane Color.png-139b193f8444639b7542691a257a486c.s3tc.ctex"]
 
 [params]
 

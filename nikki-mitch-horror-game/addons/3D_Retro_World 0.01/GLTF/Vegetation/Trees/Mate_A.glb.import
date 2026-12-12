@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c44es1yc31ql5"
-path="res://.godot/imported/Mate_A.glb-f7e25e06cf2871227703156f996700d4.scn"
+path="res://.godot/imported/Mate_A.glb-6dc51582df26327ddb47ec5d7d87952e.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Mate_A.glb"
-dest_files=["res://.godot/imported/Mate_A.glb-f7e25e06cf2871227703156f996700d4.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Mate_A.glb"
+dest_files=["res://.godot/imported/Mate_A.glb-6dc51582df26327ddb47ec5d7d87952e.scn"]
 
 [params]
 

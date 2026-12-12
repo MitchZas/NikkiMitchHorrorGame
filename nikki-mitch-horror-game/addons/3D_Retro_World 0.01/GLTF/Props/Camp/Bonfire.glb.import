@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://13m8k8okcuql"
-path="res://.godot/imported/Bonfire.glb-5bbeec4b6e0fdb7dac605da6306d6e87.scn"
+path="res://.godot/imported/Bonfire.glb-efd50ec71966cf8db208b0135f949beb.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Bonfire.glb"
-dest_files=["res://.godot/imported/Bonfire.glb-5bbeec4b6e0fdb7dac605da6306d6e87.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Bonfire.glb"
+dest_files=["res://.godot/imported/Bonfire.glb-efd50ec71966cf8db208b0135f949beb.scn"]
 
 [params]
 

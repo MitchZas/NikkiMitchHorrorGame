@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b1atu8n58p5o"
-path="res://.godot/imported/Birch_C.glb-745ff43906f202a87d1c9af4e8d0babd.scn"
+path="res://.godot/imported/Birch_C.glb-0f207820680b7f78934b15398ca64a0a.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_C.glb"
-dest_files=["res://.godot/imported/Birch_C.glb-745ff43906f202a87d1c9af4e8d0babd.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_C.glb"
+dest_files=["res://.godot/imported/Birch_C.glb-0f207820680b7f78934b15398ca64a0a.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://doxmi32u00r45"
-path.s3tc="res://.godot/imported/OakBreakB_Ucupaint OakTree_Break Color.png-1250350d6b48d2a65c55fe67238d6373.s3tc.ctex"
+path.s3tc="res://.godot/imported/OakBreakB_Ucupaint OakTree_Break Color.png-518d548de0d9fe8d0abcd7fd472e0a38.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/OakBreakB_Ucupaint OakTree_Break Color.png"
-dest_files=["res://.godot/imported/OakBreakB_Ucupaint OakTree_Break Color.png-1250350d6b48d2a65c55fe67238d6373.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/OakBreakB_Ucupaint OakTree_Break Color.png"
+dest_files=["res://.godot/imported/OakBreakB_Ucupaint OakTree_Break Color.png-518d548de0d9fe8d0abcd7fd472e0a38.s3tc.ctex"]
 
 [params]
 

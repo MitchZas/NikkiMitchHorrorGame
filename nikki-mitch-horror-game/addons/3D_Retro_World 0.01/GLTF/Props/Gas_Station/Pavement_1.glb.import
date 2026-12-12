@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://swmnvay3tulc"
-path="res://.godot/imported/Pavement_1.glb-942a364e87326e51fc1da1c6bcba569b.scn"
+path="res://.godot/imported/Pavement_1.glb-fffb0f8eebcdc390894c1a000720e340.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Pavement_1.glb"
-dest_files=["res://.godot/imported/Pavement_1.glb-942a364e87326e51fc1da1c6bcba569b.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Pavement_1.glb"
+dest_files=["res://.godot/imported/Pavement_1.glb-fffb0f8eebcdc390894c1a000720e340.scn"]
 
 [params]
 

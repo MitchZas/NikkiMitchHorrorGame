@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://eppvhunw6isq"
-path="res://.godot/imported/Window_4x3_B.glb-cbc390e36b41cfdbb01152eafc6d80b7.scn"
+path="res://.godot/imported/Window_4x3_B.glb-5fb00a86b333ab3a3014b34e47cbb4f3.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Window_4x3_B.glb"
-dest_files=["res://.godot/imported/Window_4x3_B.glb-cbc390e36b41cfdbb01152eafc6d80b7.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Window_4x3_B.glb"
+dest_files=["res://.godot/imported/Window_4x3_B.glb-5fb00a86b333ab3a3014b34e47cbb4f3.scn"]
 
 [params]
 

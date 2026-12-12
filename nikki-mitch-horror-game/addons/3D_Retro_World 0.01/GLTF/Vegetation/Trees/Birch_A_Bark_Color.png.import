@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ct7hvln4eqogx"
-path.s3tc="res://.godot/imported/Birch_A_Bark_Color.png-30666ae190377f0d4b40ce7f6dada4fe.s3tc.ctex"
+path.s3tc="res://.godot/imported/Birch_A_Bark_Color.png-cbeb7a56061bbd9058fe92e3eae1f7b6.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_A_Bark_Color.png"
-dest_files=["res://.godot/imported/Birch_A_Bark_Color.png-30666ae190377f0d4b40ce7f6dada4fe.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_A_Bark_Color.png"
+dest_files=["res://.godot/imported/Birch_A_Bark_Color.png-cbeb7a56061bbd9058fe92e3eae1f7b6.s3tc.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://djy5wk336wu2w"
-path="res://.godot/imported/Wall_Pillar.glb-2dc172e2be5d722771fc177a8503c396.scn"
+path="res://.godot/imported/Wall_Pillar.glb-92f10a2c51a0bd207d7a922e18f7a30e.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Wall_Pillar.glb"
-dest_files=["res://.godot/imported/Wall_Pillar.glb-2dc172e2be5d722771fc177a8503c396.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Wall_Pillar.glb"
+dest_files=["res://.godot/imported/Wall_Pillar.glb-92f10a2c51a0bd207d7a922e18f7a30e.scn"]
 
 [params]
 

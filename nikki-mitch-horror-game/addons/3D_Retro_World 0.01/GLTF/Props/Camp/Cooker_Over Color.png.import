@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://kn1umk33vq4q"
-path.s3tc="res://.godot/imported/Cooker_Over Color.png-06f8239784f9c04b1b266603ec54f300.s3tc.ctex"
+path.s3tc="res://.godot/imported/Cooker_Over Color.png-171a2e5cf6e6eda41a8c058aba8628b4.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Cooker_Over Color.png"
-dest_files=["res://.godot/imported/Cooker_Over Color.png-06f8239784f9c04b1b266603ec54f300.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Cooker_Over Color.png"
+dest_files=["res://.godot/imported/Cooker_Over Color.png-171a2e5cf6e6eda41a8c058aba8628b4.s3tc.ctex"]
 
 [params]
 

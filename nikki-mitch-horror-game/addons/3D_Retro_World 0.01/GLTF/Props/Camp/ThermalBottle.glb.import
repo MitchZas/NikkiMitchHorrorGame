@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b4jia1wap6eoj"
-path="res://.godot/imported/ThermalBottle.glb-411db01ee7cb7152baa84d495c892637.scn"
+path="res://.godot/imported/ThermalBottle.glb-f42adb7c69a2cab672f42459eceb83e9.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/ThermalBottle.glb"
-dest_files=["res://.godot/imported/ThermalBottle.glb-411db01ee7cb7152baa84d495c892637.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/ThermalBottle.glb"
+dest_files=["res://.godot/imported/ThermalBottle.glb-f42adb7c69a2cab672f42459eceb83e9.scn"]
 
 [params]
 

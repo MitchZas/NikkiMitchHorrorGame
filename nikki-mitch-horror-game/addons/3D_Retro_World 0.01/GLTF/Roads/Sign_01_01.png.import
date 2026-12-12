@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vvatfuocif6f"
-path.s3tc="res://.godot/imported/Sign_01_01.png-1e4baf5d9467da4fd772090cd28ff24b.s3tc.ctex"
+path.s3tc="res://.godot/imported/Sign_01_01.png-90dcaf0494e424c820f948ffe2a0424c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Roads/Sign_01_01.png"
-dest_files=["res://.godot/imported/Sign_01_01.png-1e4baf5d9467da4fd772090cd28ff24b.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Roads/Sign_01_01.png"
+dest_files=["res://.godot/imported/Sign_01_01.png-90dcaf0494e424c820f948ffe2a0424c.s3tc.ctex"]
 
 [params]
 

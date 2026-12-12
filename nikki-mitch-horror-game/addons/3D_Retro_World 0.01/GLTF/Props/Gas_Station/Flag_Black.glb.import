@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dob5hd16kprn4"
-path="res://.godot/imported/Flag_Black.glb-496d428ed3a924a615f24a6b4ed45b7f.scn"
+path="res://.godot/imported/Flag_Black.glb-57cbef9471dc7e8a71e42b6bffeb68a3.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Flag_Black.glb"
-dest_files=["res://.godot/imported/Flag_Black.glb-496d428ed3a924a615f24a6b4ed45b7f.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Flag_Black.glb"
+dest_files=["res://.godot/imported/Flag_Black.glb-57cbef9471dc7e8a71e42b6bffeb68a3.scn"]
 
 [params]
 

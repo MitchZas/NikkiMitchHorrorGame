@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://sdav65yeujed"
-path.s3tc="res://.godot/imported/GasRoof_3_Roof.png-68089d2274f2c225ec8e2fe3063796a8.s3tc.ctex"
+path.s3tc="res://.godot/imported/GasRoof_3_Roof.png-5eed5d651c12cb9a4f2ffc4a7fcaf617.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/GasRoof_3_Roof.png"
-dest_files=["res://.godot/imported/GasRoof_3_Roof.png-68089d2274f2c225ec8e2fe3063796a8.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/GasRoof_3_Roof.png"
+dest_files=["res://.godot/imported/GasRoof_3_Roof.png-5eed5d651c12cb9a4f2ffc4a7fcaf617.s3tc.ctex"]
 
 [params]
 

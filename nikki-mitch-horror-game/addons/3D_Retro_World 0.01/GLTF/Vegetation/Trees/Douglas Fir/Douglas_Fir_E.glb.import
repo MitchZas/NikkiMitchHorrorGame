@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://crcecabhrco1y"
-path="res://.godot/imported/Douglas_Fir_E.glb-e4353fdc368dce13c8de162f7dd672f0.scn"
+path="res://.godot/imported/Douglas_Fir_E.glb-d54fb668a365141c30f3dd46a639ee0c.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_E.glb"
-dest_files=["res://.godot/imported/Douglas_Fir_E.glb-e4353fdc368dce13c8de162f7dd672f0.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_E.glb"
+dest_files=["res://.godot/imported/Douglas_Fir_E.glb-d54fb668a365141c30f3dd46a639ee0c.scn"]
 
 [params]
 

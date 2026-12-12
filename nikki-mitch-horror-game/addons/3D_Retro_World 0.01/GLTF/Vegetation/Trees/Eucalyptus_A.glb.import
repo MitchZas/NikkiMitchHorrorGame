@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cm4wdx11ogqq3"
-path="res://.godot/imported/Eucalyptus_A.glb-0082fd2f6700ca4f79362f0077f48bdc.scn"
+path="res://.godot/imported/Eucalyptus_A.glb-b04f3556acf7949ca03129ffa18dc101.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Eucalyptus_A.glb"
-dest_files=["res://.godot/imported/Eucalyptus_A.glb-0082fd2f6700ca4f79362f0077f48bdc.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Eucalyptus_A.glb"
+dest_files=["res://.godot/imported/Eucalyptus_A.glb-b04f3556acf7949ca03129ffa18dc101.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d4ipe8qr31qef"
-path="res://.godot/imported/Bush_C.glb-42b215b674f62355c423e29f8eb7adec.scn"
+path="res://.godot/imported/Bush_C.glb-6a3b45e8dc90f41f6c7fd300e9a7b82f.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Bush_A/Bush_C.glb"
-dest_files=["res://.godot/imported/Bush_C.glb-42b215b674f62355c423e29f8eb7adec.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Bush_A/Bush_C.glb"
+dest_files=["res://.godot/imported/Bush_C.glb-6a3b45e8dc90f41f6c7fd300e9a7b82f.scn"]
 
 [params]
 

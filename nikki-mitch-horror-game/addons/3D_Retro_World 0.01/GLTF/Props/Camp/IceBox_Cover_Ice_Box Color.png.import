@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6b6snnaqpof4"
-path.s3tc="res://.godot/imported/IceBox_Cover_Ice_Box Color.png-660d8403b46298811aff84eafb35fbfb.s3tc.ctex"
+path.s3tc="res://.godot/imported/IceBox_Cover_Ice_Box Color.png-70e0b8cc5d7439a8a0d43543c2dbe883.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/IceBox_Cover_Ice_Box Color.png"
-dest_files=["res://.godot/imported/IceBox_Cover_Ice_Box Color.png-660d8403b46298811aff84eafb35fbfb.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/IceBox_Cover_Ice_Box Color.png"
+dest_files=["res://.godot/imported/IceBox_Cover_Ice_Box Color.png-70e0b8cc5d7439a8a0d43543c2dbe883.s3tc.ctex"]
 
 [params]
 

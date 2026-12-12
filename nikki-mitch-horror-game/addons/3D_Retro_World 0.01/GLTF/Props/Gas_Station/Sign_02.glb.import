@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c6arx2mitd14c"
-path="res://.godot/imported/Sign_02.glb-e91a4f271b1183208ea9502c33b57b1c.scn"
+path="res://.godot/imported/Sign_02.glb-8e67c50672b3a8dc6666fdf107159b55.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Sign_02.glb"
-dest_files=["res://.godot/imported/Sign_02.glb-e91a4f271b1183208ea9502c33b57b1c.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Sign_02.glb"
+dest_files=["res://.godot/imported/Sign_02.glb-8e67c50672b3a8dc6666fdf107159b55.scn"]
 
 [params]
 

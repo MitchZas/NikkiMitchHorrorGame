@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvimkeghyo38i"
-path.s3tc="res://.godot/imported/Picea_Abies_A_BarkAlbedo.png-d65ca63eb948960554a04faa3a7ff3d2.s3tc.ctex"
+path.s3tc="res://.godot/imported/Picea_Abies_A_BarkAlbedo.png-befd7fe9c31adbb311a1cf76226bf200.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_A_BarkAlbedo.png"
-dest_files=["res://.godot/imported/Picea_Abies_A_BarkAlbedo.png-d65ca63eb948960554a04faa3a7ff3d2.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_A_BarkAlbedo.png"
+dest_files=["res://.godot/imported/Picea_Abies_A_BarkAlbedo.png-befd7fe9c31adbb311a1cf76226bf200.s3tc.ctex"]
 
 [params]
 

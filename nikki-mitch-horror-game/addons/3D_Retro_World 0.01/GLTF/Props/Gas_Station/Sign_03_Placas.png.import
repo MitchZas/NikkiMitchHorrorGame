@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b8s8f8kth6m11"
-path.s3tc="res://.godot/imported/Sign_03_Placas.png-2291e2d110b751dfd562e63d1b6c9242.s3tc.ctex"
+path.s3tc="res://.godot/imported/Sign_03_Placas.png-eaad8ca1985efa16aed43a61e424a37b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Sign_03_Placas.png"
-dest_files=["res://.godot/imported/Sign_03_Placas.png-2291e2d110b751dfd562e63d1b6c9242.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Sign_03_Placas.png"
+dest_files=["res://.godot/imported/Sign_03_Placas.png-eaad8ca1985efa16aed43a61e424a37b.s3tc.ctex"]
 
 [params]
 

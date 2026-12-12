@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dnvf5ponyctea"
-path="res://.godot/imported/Cooker.glb-507901e3fa97d96266228630a0dadf93.scn"
+path="res://.godot/imported/Cooker.glb-a983771b581f0bee028ff8cad0c407a4.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Cooker.glb"
-dest_files=["res://.godot/imported/Cooker.glb-507901e3fa97d96266228630a0dadf93.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Cooker.glb"
+dest_files=["res://.godot/imported/Cooker.glb-a983771b581f0bee028ff8cad0c407a4.scn"]
 
 [params]
 

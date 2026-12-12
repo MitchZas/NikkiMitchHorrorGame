@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dctxpdmq8xpfl"
-path.s3tc="res://.godot/imported/Mate_B_Bark_Color.png-d6d375faf520405e1ee12c72be7cd7eb.s3tc.ctex"
+path.s3tc="res://.godot/imported/Mate_B_Bark_Color.png-d883d7bd3dabaf94f44108db4bbba0e3.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Mate_B_Bark_Color.png"
-dest_files=["res://.godot/imported/Mate_B_Bark_Color.png-d6d375faf520405e1ee12c72be7cd7eb.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Mate_B_Bark_Color.png"
+dest_files=["res://.godot/imported/Mate_B_Bark_Color.png-d883d7bd3dabaf94f44108db4bbba0e3.s3tc.ctex"]
 
 [params]
 

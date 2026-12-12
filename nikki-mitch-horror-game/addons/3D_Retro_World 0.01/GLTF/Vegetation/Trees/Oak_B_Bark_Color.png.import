@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cojagdtgrl5t2"
-path.s3tc="res://.godot/imported/Oak_B_Bark_Color.png-f0e8bfe49c625ab961d13141158c2a69.s3tc.ctex"
+path.s3tc="res://.godot/imported/Oak_B_Bark_Color.png-c0b85cca3d0e8a1abe2d0f5097ff2ebf.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_B_Bark_Color.png"
-dest_files=["res://.godot/imported/Oak_B_Bark_Color.png-f0e8bfe49c625ab961d13141158c2a69.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Oak_B_Bark_Color.png"
+dest_files=["res://.godot/imported/Oak_B_Bark_Color.png-c0b85cca3d0e8a1abe2d0f5097ff2ebf.s3tc.ctex"]
 
 [params]
 

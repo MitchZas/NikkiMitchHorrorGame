@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dtbpsbn8dbu1w"
-path="res://.godot/imported/Scoth_Pine_F.glb-12682ea0a340182e2577767f3a553931.scn"
+path="res://.godot/imported/Scoth_Pine_F.glb-178f7db63a024ebbbfea202533f6b097.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Scoth Pine/Scoth_Pine_F.glb"
-dest_files=["res://.godot/imported/Scoth_Pine_F.glb-12682ea0a340182e2577767f3a553931.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Scoth Pine/Scoth_Pine_F.glb"
+dest_files=["res://.godot/imported/Scoth_Pine_F.glb-178f7db63a024ebbbfea202533f6b097.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dutsuv0ao6axs"
-path="res://.godot/imported/RockB_02.glb-846219ac22be983ae149766a2ca4a8cd.scn"
+path="res://.godot/imported/RockB_02.glb-825f2340b32ad9b2f5d4d85daec673a2.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Rocks/RockB_02.glb"
-dest_files=["res://.godot/imported/RockB_02.glb-846219ac22be983ae149766a2ca4a8cd.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Rocks/RockB_02.glb"
+dest_files=["res://.godot/imported/RockB_02.glb-825f2340b32ad9b2f5d4d85daec673a2.scn"]
 
 [params]
 

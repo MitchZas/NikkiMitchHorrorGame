@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b36kpa8rmy7c"
-path="res://.godot/imported/Senacio_A.glb-21338f87b3f7b9387783be9c2fe807cd.scn"
+path="res://.godot/imported/Senacio_A.glb-9537fbbca9fa913b628d2f858b631282.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Senacio_A.glb"
-dest_files=["res://.godot/imported/Senacio_A.glb-21338f87b3f7b9387783be9c2fe807cd.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Senacio_A.glb"
+dest_files=["res://.godot/imported/Senacio_A.glb-9537fbbca9fa913b628d2f858b631282.scn"]
 
 [params]
 

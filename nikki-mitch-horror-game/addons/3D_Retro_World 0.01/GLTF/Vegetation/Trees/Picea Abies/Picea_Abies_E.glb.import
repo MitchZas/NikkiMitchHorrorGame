@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://fmt3n3s7soyd"
-path="res://.godot/imported/Picea_Abies_E.glb-c00608a5d9689153ce44c3137f2c9b34.scn"
+path="res://.godot/imported/Picea_Abies_E.glb-534a49bcef29f961dd53321455d38b15.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_E.glb"
-dest_files=["res://.godot/imported/Picea_Abies_E.glb-c00608a5d9689153ce44c3137f2c9b34.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Picea Abies/Picea_Abies_E.glb"
+dest_files=["res://.godot/imported/Picea_Abies_E.glb-534a49bcef29f961dd53321455d38b15.scn"]
 
 [params]
 

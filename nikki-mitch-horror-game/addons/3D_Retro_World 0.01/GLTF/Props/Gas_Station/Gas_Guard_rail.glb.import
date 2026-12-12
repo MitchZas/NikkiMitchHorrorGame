@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ds4fkt6lj1fal"
-path="res://.godot/imported/Gas_Guard_rail.glb-84d673cd765785b9dbe44b67f7e9a2c9.scn"
+path="res://.godot/imported/Gas_Guard_rail.glb-958163623bb524ead65118c520d039b5.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas_Guard_rail.glb"
-dest_files=["res://.godot/imported/Gas_Guard_rail.glb-84d673cd765785b9dbe44b67f7e9a2c9.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas_Guard_rail.glb"
+dest_files=["res://.godot/imported/Gas_Guard_rail.glb-958163623bb524ead65118c520d039b5.scn"]
 
 [params]
 

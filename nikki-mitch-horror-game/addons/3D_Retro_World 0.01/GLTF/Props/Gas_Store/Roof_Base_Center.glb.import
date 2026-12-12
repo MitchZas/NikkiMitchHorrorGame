@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bucb7kmwpopwi"
-path="res://.godot/imported/Roof_Base_Center.glb-91df0a5fb7c1f41b402faa68b5ee087b.scn"
+path="res://.godot/imported/Roof_Base_Center.glb-b2e443def869fc929caeeae58ed74eee.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Roof_Base_Center.glb"
-dest_files=["res://.godot/imported/Roof_Base_Center.glb-91df0a5fb7c1f41b402faa68b5ee087b.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Roof_Base_Center.glb"
+dest_files=["res://.godot/imported/Roof_Base_Center.glb-b2e443def869fc929caeeae58ed74eee.scn"]
 
 [params]
 

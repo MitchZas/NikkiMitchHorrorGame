@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b82vx44fymk2d"]
+
+[ext_resource type="PackedScene" uid="uid://be7v1hxcptc50" path="res://Addons/3D_Retro_World 0.01/GLTF/Rocks/RockB_01.glb" id="1_l37o5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_14jq3"]
+size = Vector3(5, 2.5, 5.7000003)
+
+[node name="Rock1" type="StaticBody3D" unique_id=1853934110]
+
+[node name="RockB_01" parent="." unique_id=279757593 instance=ExtResource("1_l37o5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6000001, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=948588643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5762787e-07, 0.75, 0.05000025)
+shape = SubResource("BoxShape3D_14jq3")

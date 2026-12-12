@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dy5lmd1ab53pl"
-path.s3tc="res://.godot/imported/Birch_C_Atlas_Color.png-ab0557dd80652ee7f4ab23aed1229b07.s3tc.ctex"
+path.s3tc="res://.godot/imported/Birch_C_Atlas_Color.png-3dbdee47d22f39aace00b20bc5c0cbda.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_C_Atlas_Color.png"
-dest_files=["res://.godot/imported/Birch_C_Atlas_Color.png-ab0557dd80652ee7f4ab23aed1229b07.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Birch_C_Atlas_Color.png"
+dest_files=["res://.godot/imported/Birch_C_Atlas_Color.png-3dbdee47d22f39aace00b20bc5c0cbda.s3tc.ctex"]
 
 [params]
 

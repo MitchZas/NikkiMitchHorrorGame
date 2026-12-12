@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c20px3gpiuo0a"
-path.s3tc="res://.godot/imported/Senacio_A_Senacio_A_Color.png-a5f11b486c8cc0c96edc83716e9b54af.s3tc.ctex"
+path.s3tc="res://.godot/imported/Senacio_A_Senacio_A_Color.png-3e9783f47daf747fa5fa1282e7a1a9a5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Senacio_A_Senacio_A_Color.png"
-dest_files=["res://.godot/imported/Senacio_A_Senacio_A_Color.png-a5f11b486c8cc0c96edc83716e9b54af.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Senacio_A_Senacio_A_Color.png"
+dest_files=["res://.godot/imported/Senacio_A_Senacio_A_Color.png-3e9783f47daf747fa5fa1282e7a1a9a5.s3tc.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cga1icpk2veyn"
-path.s3tc="res://.godot/imported/Roof_Floor_Walls.png-1da6fcd455e0291e9f139977cb94df89.s3tc.ctex"
+path.s3tc="res://.godot/imported/Roof_Floor_Walls.png-726e3d0ae31459e7f3c9f032e092945f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Roof_Floor_Walls.png"
-dest_files=["res://.godot/imported/Roof_Floor_Walls.png-1da6fcd455e0291e9f139977cb94df89.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Store/Roof_Floor_Walls.png"
+dest_files=["res://.godot/imported/Roof_Floor_Walls.png-726e3d0ae31459e7f3c9f032e092945f.s3tc.ctex"]
 
 [params]
 

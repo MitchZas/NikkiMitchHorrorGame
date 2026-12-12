@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dw1gccm6bybv8"
-path.s3tc="res://.godot/imported/Eucalyptus_B_EucaliptoTree_2_Billboard_Color.png-0e9058e856bc7fd8914e108384168988.s3tc.ctex"
+path.s3tc="res://.godot/imported/Eucalyptus_B_EucaliptoTree_2_Billboard_Color.png-f7253b41ec54db132b9ff62289f0b570.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Eucalyptus_B_EucaliptoTree_2_Billboard_Color.png"
-dest_files=["res://.godot/imported/Eucalyptus_B_EucaliptoTree_2_Billboard_Color.png-0e9058e856bc7fd8914e108384168988.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Eucalyptus_B_EucaliptoTree_2_Billboard_Color.png"
+dest_files=["res://.godot/imported/Eucalyptus_B_EucaliptoTree_2_Billboard_Color.png-f7253b41ec54db132b9ff62289f0b570.s3tc.ctex"]
 
 [params]
 

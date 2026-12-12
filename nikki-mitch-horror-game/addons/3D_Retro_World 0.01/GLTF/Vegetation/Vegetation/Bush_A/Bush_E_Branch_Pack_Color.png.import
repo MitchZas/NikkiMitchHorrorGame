@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c28dix1kqwbgu"
-path.s3tc="res://.godot/imported/Bush_E_Branch_Pack_Color.png-b0ca1181f1b7dadfcad811878115ecf5.s3tc.ctex"
+path.s3tc="res://.godot/imported/Bush_E_Branch_Pack_Color.png-ccce6ae349ba9cc88e576abf703d69be.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Bush_A/Bush_E_Branch_Pack_Color.png"
-dest_files=["res://.godot/imported/Bush_E_Branch_Pack_Color.png-b0ca1181f1b7dadfcad811878115ecf5.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Bush_A/Bush_E_Branch_Pack_Color.png"
+dest_files=["res://.godot/imported/Bush_E_Branch_Pack_Color.png-ccce6ae349ba9cc88e576abf703d69be.s3tc.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c56l53g8g2q5c"
-path.s3tc="res://.godot/imported/Pan_A_Camping_01 2 Color.png-6727bab1bc7d8611ae285ff9a83ae6a1.s3tc.ctex"
+path.s3tc="res://.godot/imported/Pan_A_Camping_01 2 Color.png-59285f72c6f89f03f9dad801a59a296e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Pan_A_Camping_01 2 Color.png"
-dest_files=["res://.godot/imported/Pan_A_Camping_01 2 Color.png-6727bab1bc7d8611ae285ff9a83ae6a1.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Pan_A_Camping_01 2 Color.png"
+dest_files=["res://.godot/imported/Pan_A_Camping_01 2 Color.png-59285f72c6f89f03f9dad801a59a296e.s3tc.ctex"]
 
 [params]
 

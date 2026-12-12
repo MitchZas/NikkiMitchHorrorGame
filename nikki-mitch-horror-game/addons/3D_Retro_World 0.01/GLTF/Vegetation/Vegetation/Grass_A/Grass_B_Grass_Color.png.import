@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lctvxqqg5jqc"
-path.s3tc="res://.godot/imported/Grass_B_Grass_Color.png-eb8d357835ae32e189d590bce892ef71.s3tc.ctex"
+path.s3tc="res://.godot/imported/Grass_B_Grass_Color.png-f3fa8313bcb44f2f4bfd829d9fb525a8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Grass_A/Grass_B_Grass_Color.png"
-dest_files=["res://.godot/imported/Grass_B_Grass_Color.png-eb8d357835ae32e189d590bce892ef71.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Grass_A/Grass_B_Grass_Color.png"
+dest_files=["res://.godot/imported/Grass_B_Grass_Color.png-f3fa8313bcb44f2f4bfd829d9fb525a8.s3tc.ctex"]
 
 [params]
 

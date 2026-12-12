@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dof5l23r0k0md"
-path="res://.godot/imported/Pan_A.glb-79673992d70172a61af1dfbee572ca02.scn"
+path="res://.godot/imported/Pan_A.glb-9d68c601a0035452934b3fae0ecdfadc.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/Pan_A.glb"
-dest_files=["res://.godot/imported/Pan_A.glb-79673992d70172a61af1dfbee572ca02.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/Pan_A.glb"
+dest_files=["res://.godot/imported/Pan_A.glb-9d68c601a0035452934b3fae0ecdfadc.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b2o2erpmcbu5p"
-path="res://.godot/imported/Road_02.glb-d1b36ecd07044f4f1870c33adb6d47c3.scn"
+path="res://.godot/imported/Road_02.glb-a0d6f29fdc4defae1b2cd0e3a4da65c6.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Roads/Road_02.glb"
-dest_files=["res://.godot/imported/Road_02.glb-d1b36ecd07044f4f1870c33adb6d47c3.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Roads/Road_02.glb"
+dest_files=["res://.godot/imported/Road_02.glb-a0d6f29fdc4defae1b2cd0e3a4da65c6.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d0aaocuf0qgsa"
-path="res://.godot/imported/Grass_E.glb-83e30ca6ba195d66e03051f679fbcd4a.scn"
+path="res://.godot/imported/Grass_E.glb-01af55c8fd744f8ae0091b875fd6e1e6.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Grass_A/Grass_E.glb"
-dest_files=["res://.godot/imported/Grass_E.glb-83e30ca6ba195d66e03051f679fbcd4a.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Vegetation/Grass_A/Grass_E.glb"
+dest_files=["res://.godot/imported/Grass_E.glb-01af55c8fd744f8ae0091b875fd6e1e6.scn"]
 
 [params]
 

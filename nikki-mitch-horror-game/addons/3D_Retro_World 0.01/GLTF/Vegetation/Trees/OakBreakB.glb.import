@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dpykkanb8u7v5"
-path="res://.godot/imported/OakBreakB.glb-086a7f6c6ead971982ee1321aff7bc9b.scn"
+path="res://.godot/imported/OakBreakB.glb-59b27058ebc180272fe90b608f56fefa.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/OakBreakB.glb"
-dest_files=["res://.godot/imported/OakBreakB.glb-086a7f6c6ead971982ee1321aff7bc9b.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/OakBreakB.glb"
+dest_files=["res://.godot/imported/OakBreakB.glb-59b27058ebc180272fe90b608f56fefa.scn"]
 
 [params]
 

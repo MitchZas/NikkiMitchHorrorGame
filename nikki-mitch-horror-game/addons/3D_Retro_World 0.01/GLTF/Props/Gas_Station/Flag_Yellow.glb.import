@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dkgixur2k3or4"
-path="res://.godot/imported/Flag_Yellow.glb-779fa720f59c88554420fbc4a098521a.scn"
+path="res://.godot/imported/Flag_Yellow.glb-530cc49cefab106c9d8b1e303c903666.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Flag_Yellow.glb"
-dest_files=["res://.godot/imported/Flag_Yellow.glb-779fa720f59c88554420fbc4a098521a.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Flag_Yellow.glb"
+dest_files=["res://.godot/imported/Flag_Yellow.glb-530cc49cefab106c9d8b1e303c903666.scn"]
 
 [params]
 

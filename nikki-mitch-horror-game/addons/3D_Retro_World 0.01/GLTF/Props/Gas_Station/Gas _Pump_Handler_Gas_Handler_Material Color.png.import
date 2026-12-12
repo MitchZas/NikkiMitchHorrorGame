@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ci4xtswtyqajp"
-path.s3tc="res://.godot/imported/Gas _Pump_Handler_Gas_Handler_Material Color.png-6eb19b634564bc40cac7f853963b1fd0.s3tc.ctex"
+path.s3tc="res://.godot/imported/Gas _Pump_Handler_Gas_Handler_Material Color.png-9dd8249c717f5fee155be8d45aba6b86.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas _Pump_Handler_Gas_Handler_Material Color.png"
-dest_files=["res://.godot/imported/Gas _Pump_Handler_Gas_Handler_Material Color.png-6eb19b634564bc40cac7f853963b1fd0.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Gas_Station/Gas _Pump_Handler_Gas_Handler_Material Color.png"
+dest_files=["res://.godot/imported/Gas _Pump_Handler_Gas_Handler_Material Color.png-9dd8249c717f5fee155be8d45aba6b86.s3tc.ctex"]
 
 [params]
 

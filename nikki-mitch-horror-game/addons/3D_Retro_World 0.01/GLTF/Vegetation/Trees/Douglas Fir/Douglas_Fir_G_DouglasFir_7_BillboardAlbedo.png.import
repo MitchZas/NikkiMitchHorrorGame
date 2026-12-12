@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4r3end8e6oc"
-path.s3tc="res://.godot/imported/Douglas_Fir_G_DouglasFir_7_BillboardAlbedo.png-673bf7a4410011cf029afe75aaec2cb7.s3tc.ctex"
+path.s3tc="res://.godot/imported/Douglas_Fir_G_DouglasFir_7_BillboardAlbedo.png-e10854ab13572c020a3eab82f93248e5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_G_DouglasFir_7_BillboardAlbedo.png"
-dest_files=["res://.godot/imported/Douglas_Fir_G_DouglasFir_7_BillboardAlbedo.png-673bf7a4410011cf029afe75aaec2cb7.s3tc.ctex"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Vegetation/Trees/Douglas Fir/Douglas_Fir_G_DouglasFir_7_BillboardAlbedo.png"
+dest_files=["res://.godot/imported/Douglas_Fir_G_DouglasFir_7_BillboardAlbedo.png-e10854ab13572c020a3eab82f93248e5.s3tc.ctex"]
 
 [params]
 

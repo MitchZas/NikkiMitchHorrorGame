@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cc0dlcx8g8p7d"
-path="res://.godot/imported/SleepingBag.glb-6b0afb02c4fe2d532c85a2ab5e58a136.scn"
+path="res://.godot/imported/SleepingBag.glb-11e53a655a161ed50929e7384ab69cdf.scn"
 
 [deps]
 
-source_file="res://addons/3D_Retro_World 0.01/GLTF/Props/Camp/SleepingBag.glb"
-dest_files=["res://.godot/imported/SleepingBag.glb-6b0afb02c4fe2d532c85a2ab5e58a136.scn"]
+source_file="res://Addons/3D_Retro_World 0.01/GLTF/Props/Camp/SleepingBag.glb"
+dest_files=["res://.godot/imported/SleepingBag.glb-11e53a655a161ed50929e7384ab69cdf.scn"]
 
 [params]
 
