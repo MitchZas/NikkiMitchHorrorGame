@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://eg135v31mv4k"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_14jq3"]
+
+[node name="Letter" type="MeshInstance3D" unique_id=192245145]
+mesh = SubResource("PlaneMesh_14jq3")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=428175916]
+transform = Transform3D(0.8, 0, 0, 0, -1.4901161e-08, 0.99999994, 0, -0.99999994, -1.4901161e-08, 0, 0.098480776, -0.01736482)
+text = "[MC NAME],
+
+I know it’s been a while since we’ve talked, but you’re not exactly the easiest person to find. I heard you went to the other side of the world after school (your [family member/grandmother/family friend?] kept me updated for years). I also heard that you’re back now. Well, back in this hemisphere at least. But that’s something, right?
+
+[-] gave me your new address (before she passed), so I wanted to reach out. [DATE of SIGNIFICANCE] is coming up and you haven’t been back for years but I wanted to tell you that you’re still welcome here. And I’m sure everyone would love to see you again. I’d love to see you again. I get why you left, but sometimes I wish you looked back, you know? 
+
+Anyway, if you want to come home, the [MOTEL] is still open. Technically. Things have been as slow as they’ve ever been, but we keep trucking along. I’m sure [MOTEL OWNER] would give you a discount since you used to tutor his nephew. I’d offer to house you but I barely have enough room for me and my cats.
+
+Give me a call from the bus stop if you decide to visit.
+
+[FRIEND’S NAME]
+"
+font_size = 10
+outline_size = 10
+line_spacing = 2.0
+autowrap_mode = 2
