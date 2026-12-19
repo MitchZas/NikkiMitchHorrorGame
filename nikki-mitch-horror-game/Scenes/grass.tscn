@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dcjb7nhgbyx1q"]
+
+[ext_resource type="Texture2D" uid="uid://568bv222m1ny" path="res://Addons/3D_Retro_World 0.01/Textures/tileable-img_0062-dark.png" id="1_ewrq5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_khvpl"]
+albedo_texture = ExtResource("1_ewrq5")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_pp5cw"]
+material = SubResource("StandardMaterial3D_khvpl")
+
+[node name="Grass" type="MeshInstance3D" unique_id=1851235348]
+mesh = SubResource("PlaneMesh_pp5cw")
