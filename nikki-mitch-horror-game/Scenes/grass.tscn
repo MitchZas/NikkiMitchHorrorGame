@@ -2,11 +2,19 @@
 
 [ext_resource type="Texture2D" uid="uid://568bv222m1ny" path="res://Addons/3D_Retro_World 0.01/Textures/tileable-img_0062-dark.png" id="1_ewrq5"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_khvpl"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yewy0"]
 albedo_texture = ExtResource("1_ewrq5")
 
-[sub_resource type="PlaneMesh" id="PlaneMesh_pp5cw"]
-material = SubResource("StandardMaterial3D_khvpl")
+[sub_resource type="PlaneMesh" id="PlaneMesh_khvpl"]
+material = SubResource("StandardMaterial3D_yewy0")
 
-[node name="Grass" type="MeshInstance3D" unique_id=1851235348]
-mesh = SubResource("PlaneMesh_pp5cw")
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ewrq5"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=589313464]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=718998131]
+mesh = SubResource("PlaneMesh_khvpl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=643803974]
+shape = SubResource("ConcavePolygonShape3D_ewrq5")
